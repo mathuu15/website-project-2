@@ -1,34 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
-    <link rel="stylesheet" href="style.css">
 <head>
-       <link rel="stylesheet" href="style.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ISAAC PORTFOLIO</title>
-   
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <title>Isaac | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wallpaper" aria-hidden="true">
+  <div class="wallpaper" aria-hidden="true">
     <video autoplay muted loop playsinline>
-        <source src="video/wallpaper.mp4" type="video/mp4">
-
+      <source src="video/wallpaper.mp4" type="video/mp4">
     </video>
+    <div class="wallpaper-shade"></div>
+  </div>
 
+  <div class="page" id="top">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Isaac portfolio home">ISAAC<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#documents">Documents</a>
+      </nav>
+    </header>
 
-</div>
-    <h1> ISAAC'S PORTFOLIO</h1>
-    <p class="intro">Welcome to my portfolio!</p>
-<h2> About me</h2>
-<p>My name is Isaac.I am a passionate software Engineer Student with a strong interest in technology, problem solving and building solutions for every day task thus becoming easier
-   <p>I enjoy exploring the world of software developing websites and applications</p> 
-    <p>I am continuously learning and improving my technical skills and challenging myself through hands on projects.My goal is to become a well-rounded developer.</p>
-<h2> My Skills</h2></p>
-<p>I am a skilled software engineer with experience in Python, Java, and JavaScript.</p>
+    <main>
+      <section class="hero" aria-labelledby="intro-title">
+        <p class="eyebrow"><span class="status-dot"></span> Software engineering student</p>
+        <h1 id="intro-title">Hi, I’m Isaac.<br><span>I like building useful things.</span></h1>
+        <p class="hero-copy">I’m learning how software can solve everyday problems, one project at a time.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">See my projects <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="#documents">My documents</a>
+        </div>
+      </section>
 
+      <section class="content-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-label">01 / A little about me</p>
+          <h2 id="about-title">Curious, creative, and always learning.</h2>
+        </div>
+        <p class="section-copy">I’m a software engineering student with an interest in technology, problem-solving, and building websites and applications. I enjoy exploring new ideas, practising my skills, and taking on challenges that help me grow.</p>
+      </section>
 
-<a class="button" href="#documents">My Documents</a>
+      <section class="content-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="section-label">02 / Tools I’m learning</p>
+          <h2 id="skills-title">My skills</h2>
+        </div>
+        <div class="skill-list" aria-label="Skills">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>Python</span>
+          <span>Java</span>
+          <span>JavaScript</span>
+          <span>Problem-solving</span>
+        </div>
+      </section>
 
+      <section class="content-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="section-label">03 / Things I’m making</p>
+          <h2 id="projects-title">Projects</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="card-kicker">Current project</p>
+            <h3>My portfolio website</h3>
+            <p>A home for my introduction, skills, projects, and documents. I’m building it with HTML and CSS.</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span></div>
+          </article>
+          <article class="project-card project-next">
+            <p class="card-kicker">Up next</p>
+            <h3>Your next idea</h3>
+            <p>When you build another project, add its name here, what it does, and what you learned.</p>
+            <div class="project-tags"><span>In progress</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section documents-section" id="documents" aria-labelledby="documents-title">
+        <div class="section-heading">
+          <p class="section-label">04 / Files to share</p>
+          <h2 id="documents-title">My documents</h2>
+        </div>
+        <div class="document-card">
+          <div class="document-icon" aria-hidden="true">PDF</div>
+          <div>
+            <h3>Certificates and achievements</h3>
+            <p>Add a link to a certificate PDF here when you’re ready. Share only copies you’re comfortable making public, with private details covered.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Made by Isaac · Learning a little more every day.</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </div>
 </body>
 </html>
